@@ -1,5 +1,5 @@
-Ssh into instance
-Docker run CPU container for caffe
+Ssh into instance\
+Docker run CPU container for caffe\
 >> docker run -ti bvlc/caffe:cpu caffe --version
 Clone Plant Village analysis and code Githubs
 >> git clone https://github.com/salathegroup/plantvillage_deeplearning_paper_analysis
