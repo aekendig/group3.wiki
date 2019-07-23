@@ -15,9 +15,10 @@ Check caffe version
 docker run -ti bvlc/caffe:cpu caffe –version
 ```
 
-Move into folder for best model
+Move into directory for best model or dataset
 ```
 cd plantvillage_deeplearning_paper_analysis/googLeNet/color-80-20/finetune
+cd plantvillage_deeplearning_paper_dataset
 ```
 
 Edit documents (see code)
