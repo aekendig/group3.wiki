@@ -1,16 +1,16 @@
 Ssh into instance\
 Docker run CPU container for caffe\
-##### docker run -ti bvlc/caffe:cpu caffe --version
+###### docker run -ti bvlc/caffe:cpu caffe --version
 
-Clone Plant Village analysis and code Githubs
-> git clone https://github.com/salathegroup/plantvillage_deeplearning_paper_analysis
-> git clone https://github.com/salathegroup/plantvillage_deeplearning_paper_dataset
+Clone Plant Village analysis and code Githubs\
+###### git clone https://github.com/salathegroup/plantvillage_deeplearning_paper_analysis\
+###### git clone https://github.com/salathegroup/plantvillage_deeplearning_paper_dataset
 
-Check caffe version
-> docker run -ti bvlc/caffe:cpu caffe –version
+Check caffe version\
+###### docker run -ti bvlc/caffe:cpu caffe –version
 
-Move into folder for best model
-> cd plantvillage_deeplearning_paper_analysis/googLeNet/color-80-20/finetune
+Move into folder for best model\
+###### cd plantvillage_deeplearning_paper_analysis/googLeNet/color-80-20/finetune
 
-Edit documents (see code)
-> vi [document name]
+Edit documents (see code)\
+###### vi [document name]
