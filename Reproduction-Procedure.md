@@ -1,5 +1,5 @@
 Ssh into instance\
-Docker run CPU container for caffe
+Docker run CPU container for caffe\
 ######docker run -ti bvlc/caffe:cpu caffe --version
 
 Clone Plant Village analysis and code Githubs
